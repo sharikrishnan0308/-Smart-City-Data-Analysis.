@@ -1,0 +1,15 @@
+pandas
+seaborn
+numpy
+matplotlib
+scipy
+
+pandas: Used for pd.read_csv and data manipulation.
+
+seaborn: Used for your sb.histplot, sb.boxplot, and sb.heatmap.
+
+numpy: Used for np.number and np.ones_like (if you use the correlation mask).
+
+matplotlib: Used for plt.figure, plt.subplot, and plt.show.
+
+scipy: Used for from scipy import stats to generate the Q-Q plot.

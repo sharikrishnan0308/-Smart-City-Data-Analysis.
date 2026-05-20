@@ -1,0 +1,13 @@
+Timestamp,District,Avg_Temperature,Energy_Consumption,Traffic_Density,CO2_Levels,Public_Transit_Usage
+2025-01-01 00:00,Downtown,12.5,450,Low,350,120
+2025-01-01 01:00,Downtown,11.8,420,Low,340,45
+2025-01-01 08:00,Suburbs,10.2,600,High,410,850
+2025-01-01 09:00,Suburbs,11.5,580,High,425,780
+2025-01-01 12:00,Industrial,15.2,1200,Medium,580,300
+2025-01-01 13:00,Industrial,16.0,,Medium,600,280
+2025-01-01 17:00,Downtown,14.5,800,Very High,480,1200
+2025-01-01 18:00,Downtown,13.8,750,Very High,470,1150
+2025-01-02 08:00,Suburbs,9.5,610,High,415,840
+2025-01-02 12:00,Industrial,14.8,3500,Medium,590,290
+2025-01-02 12:00,Industrial,14.8,3500,Medium,590,290
+2025-01-02 17:00,Downtown,13.0,790,Very High,475,1210
